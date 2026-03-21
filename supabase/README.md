@@ -130,7 +130,7 @@ supabase functions deploy ispcube-sync --no-verify-jwt
 Una vez deployada la función, ejecutar la primera sync completa:
 
 ```bash
-curl -X POST https://XXXX.supabase.co/functions/v1/ispcube-sync \
+curl -X POST https://nijxnztkkycemyypsmme.supabase.co/functions/v1/ispcube-sync \
   -H "Authorization: Bearer TU_ANON_KEY" \
   -H "Content-Type: application/json" \
   -d '{"entity": "all"}'
